@@ -19,3 +19,5 @@ to do this, enter the mariadb container:
 
 To find container ID:
 `docker ps`
+
+Once the container is open, open mariadb with the command: mysql -u root -p
