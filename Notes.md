@@ -15,7 +15,7 @@
 
 to do this, enter the mariadb container:
 
-`docker exec -it [CONTAINER ID] bash
+``docker exec -it [CONTAINER ID] bash
 
 To find container ID:
-`docker ps
+``docker ps
